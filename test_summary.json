@@ -1,0 +1,9 @@
+{
+  "input_records": 24,
+  "decisions_matching_expected": 24,
+  "total_decisions": 24,
+  "validation_cases": 6,
+  "validation_passed": 6,
+  "validation_failed": 0,
+  "environment": "local Python simulation"
+}

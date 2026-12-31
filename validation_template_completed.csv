@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input - supplied 24 records,Process all records and match expected_decision,Processed 24 records; 24/24 matched,PASS,working_output_all_24_cases.csv; matches_expected column
+T02,Empty input,Process zero records without fabricating rows,Processed 0 records,PASS,Empty DataFrame created with required field names
+T03,Constraint violation - unsupported action,Reject unsupported requested_action,reject invalid input (Unsupported requested_action),PASS,Synthetic case SYN-INVALID-001

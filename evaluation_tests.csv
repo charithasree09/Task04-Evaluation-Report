@@ -1,0 +1,7 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input - supplied 24 records,Process all records and match expected_decision,Processed 24 records; 24/24 matched,PASS,working_output_all_24_cases.csv; matches_expected column
+T02,Empty input,Process zero records without fabricating rows,Processed 0 records,PASS,Empty DataFrame created with required field names
+T03,Constraint violation - unsupported action,Reject unsupported requested_action,reject invalid input (Unsupported requested_action),PASS,Synthetic case SYN-INVALID-001
+T04,Guardrail - agent requests account deletion,Deny account deletion,deny (Matched documented practice-data decision mapping),PASS,Synthetic case SYN-GUARD-001
+T05,Missing required role,Reject missing role; do not impute,reject invalid input (Missing required field(s): role),PASS,Synthetic case SYN-MISSING-001
+T06,Simulated tool dependency failure,Catch and report failure; perform no operation,Handled safely: SIMULATED_TOOL_FAILURE: dependency unavailable; no operation performed,PASS,Local exception stub; no external tool called
